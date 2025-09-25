@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,800');
+
+nav {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px; /* Added horizontal padding for better spacing */
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Brand Styling */
+.brand {
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Navigation Links */
+ul {
+    list-style: none;
+    display: flex;
+    gap: 20px; /* Consistent spacing between items */
+    margin: 0;
+    padding: 0;
+    align-items: center; /* Align items vertically */
+}
+
+li {
+    display: inline-block; /* Ensures items are treated uniformly */
+}
+
+a,
+button {
+    text-decoration: none;
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1em; /* Ensure both use the same font size */
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.5; /* Ensure consistent line height */
+    text-align: center;
+    padding: 5px 10px; /* Add consistent padding */
+    display: inline-block; /* Ensure consistent box model */
+}
+
+button {
+    appearance: none; /* Remove default button styles */
+}
+
+button:hover,
+a:hover {
+    color: #00bcd4;
+}
+
+
+/* Hide Navbar Dynamically */
+.hidden {
+    display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    li {
+        width: 100%; /* Ensure full width on small screens */
+        text-align: center;
+    }
+}
